@@ -1,10 +1,10 @@
 # Veridian Clinical — Enterprise Agentic AI Execution & Multi-System Interoperability Platform
 
-![Cloud](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure)
-![Role](https://img.shields.io/badge/Role-Principal%20AI%20Architect%20%26%20FDE%20Lead-0F5257?style=flat-square)
-![Duration](https://img.shields.io/badge/Duration-14%20Months%20(Oct%202025%20%E2%80%93%20Nov%202026)-1e293b?style=flat-square)
-![Team](https://img.shields.io/badge/Programme-24%20Members%20%7C%205%20Teams-475569?style=flat-square)
-![Status](https://img.shields.io/badge/Availability-99.9%25%20%7C%20Zero%20Unreconciled%20Commits-16a34a?style=flat-square)
+![Cloud](https://img.shields.io/static/v1?label=Cloud&message=Microsoft+Azure&color=0078D4&style=flat-square)
+![Role](https://img.shields.io/static/v1?label=Role&message=Principal+AI+Architect+%26+FDE+Lead&color=0F5257&style=flat-square)
+![Duration](https://img.shields.io/static/v1?label=Duration&message=14+Months+%28Oct+2025+-+Nov+2026%29&color=1e293b&style=flat-square)
+![Team](https://img.shields.io/static/v1?label=Programme&message=24+Members+%7C+5+Teams&color=475569&style=flat-square)
+![Status](https://img.shields.io/static/v1?label=Availability&message=99.9%25+%7C+Zero+Unreconciled+Commits&color=16a34a&style=flat-square)
 
 > **Anonymization & Confidentiality Notice:** *Veridian Clinical* is an anonymized codename for a US regulated digital-health enterprise programme. All metrics reflect verified production outcomes; illustrative snippets contain zero proprietary client code, credentials, or PHI.
 
@@ -14,7 +14,7 @@
 
 Architected and forward-deployed a greenfield, multi-tenant **agentic AI execution and multi-system interoperability platform** on **Microsoft Azure** unifying fragmented external partner integrations, compliance verification, and document intake workflows across **9M+ profiles, 180M+ messages, 20M+ processed documents, and 30+ languages**.
 
-- **Full Architecture Monograph (14-Page PDF):** [`docs/01_Veridian_Clinical_Principal_AI_Architecture_Monograph.pdf`](docs/01_Veridian_Clinical_Principal_AI_Architecture_Monograph.pdf)
+- **Full Architecture Monograph (14-Page PDF):** [`docs/veridian-clinical-brief-case-study.pdf`](docs/veridian-clinical-brief-case-study.pdf)
 - **Companion Diagrams Index:** [`diagrams/README.md`](diagrams/README.md)
 
 ---
@@ -122,7 +122,8 @@ veridian-clinical-ai-platform/
 ├── docs/
 │   └── 01_Veridian_Clinical_Principal_AI_Architecture_Monograph.pdf
 └── diagrams/
-    └── README.md   # Companion architecture diagrams index (add .mmd / .png exports here)
+    └── README.md
+    └── diagrams png
 ```
 
 ---
