@@ -122,7 +122,8 @@ veridian-clinical-ai-platform/
 ├── docs/
 │   └── 01_Veridian_Clinical_Principal_AI_Architecture_Monograph.pdf
 └── diagrams/
-    └── README.md   # Companion architecture diagrams index (add .mmd / .png exports here)
+    └── README.md
+    └── diagrams png
 ```
 
 ---
